@@ -82,6 +82,8 @@ Maker's Pet Loki by makerspet (github.com/makerspet), Apache-2.0. Firmware and R
 
 ## Bill of Material
 
+[Bill of Material (web page)](https://toolknox.github.io/hawkridge-makerspet-loki-lidar-pet-robot/bill-of-material.html): open in the browser and click straight through to each part.
+
 [Bill of Material (PDF)](docs/Loki%20LiDAR%20Home%20Robot%20-%20Bill%20of%20Material.pdf): every part to buy, with shop links.
 
 ## Documentation download
